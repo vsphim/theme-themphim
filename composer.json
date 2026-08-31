@@ -1,5 +1,5 @@
 {
-    "name": "vsphim/theme-themphim",
+    "name": "vsphim2/theme-themphim",
     "description": "Vsphim's themphim theme - Modern movie CMS theme",
     "type": "library",
     "keywords": [
@@ -20,7 +20,7 @@
         "php": "^7.3|^8.0",
         "laravel/framework": "^6|^7|^8",
         "ckfinder/ckfinder-laravel-package": "^3.5",
-        "vsphim/vsphim-core": "^1.0.0",
+        "vsphim2/vsphim-core": "^1.0.0",
         "laravel/socialite": "^5.0"
     },
     "license": "MIT",
